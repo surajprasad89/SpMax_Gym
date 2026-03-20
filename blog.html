@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>SpMax Gym - Blog</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-theme">
+
+    <!-- CSS3 Preloader -->
+    <div id="preloader">
+        <div class="loader-inner">
+            <div class="spinner"></div>
+        </div>
+    </div>
+
+    <!-- Sticky Top Navigation Bar -->
+    <header class="header-area bg-darker pb-2 pt-2">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark-transparent transition" id="main-nav" style="position: static; padding: 10px 0;">
+            <div class="container">
+                <a class="navbar-brand font-weight-bold" href="index.html">
+                    <span class="gradient-text">SPMAX</span> GYM
+                </a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ml-auto text-uppercase font-weight-bold">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Gallery</a>
+                        </li>
+                        <li class="nav-item dropdown active">
+                            <a class="nav-link dropdown-toggle" href="#" id="pagesDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                Pages <span class="sr-only">(current)</span>
+                            </a>
+                            <div class="dropdown-menu bg-dark fade-down" aria-labelledby="pagesDropdown">
+                                <a class="dropdown-item active gradient-text" href="blog.html">Blog</a>
+                                <a class="dropdown-item" href="blog-single.html">Blog Single</a>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header py-5 text-center bg-dark" style="border-bottom: 2px solid #222;">
+        <div class="container py-4 on-scroll-fade">
+            <h1 class="display-4 font-weight-bold text-white text-uppercase">Latest News</h1>
+            <p class="lead text-muted">Read our latest fitness tips and facility updates</p>
+            <nav aria-label="breadcrumb">
+              <ol class="breadcrumb bg-transparent justify-content-center mb-0 p-0">
+                <li class="breadcrumb-item"><a href="index.html" class="gradient-text">Home</a></li>
+                <li class="breadcrumb-item active text-white" aria-current="page">Blog</li>
+              </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-section py-5 bg-dark">
+        <div class="container py-4">
+            <div class="row">
+                <div class="col-lg-8">
+                    <!-- Blog Post 1 -->
+                    <div class="card bg-darker border-0 mb-5 shadow-lg hover-lift transition rounded overflow-hidden on-scroll-fade">
+                        <a href="blog-single.html">
+                            <img src="gym_img/jym01.jpg" class="card-img-top hover-zoom" alt="Blog Image">
+                        </a>
+                        <div class="card-body p-4">
+                            <div class="mb-2 text-muted small text-uppercase font-weight-bold">
+                                <i class="far fa-calendar-alt gradient-text mr-2"></i> Oct 15, 2026 
+                                <span class="mx-2">|</span> 
+                                <i class="far fa-user gradient-text mr-2"></i> Admin
+                            </div>
+                            <h3 class="card-title font-weight-bold mb-3"><a href="blog-single.html" class="text-white text-decoration-none hover-gradient">10 Essential Exercises for Beginners</a></h3>
+                            <p class="card-text text-muted mb-4">Starting your fitness journey can be overwhelming. Learn the top 10 exercises that will help you build a solid foundation without risking injury.</p>
+                            <a href="blog-single.html" class="btn btn-outline-gradient text-uppercase font-weight-bold px-4">Read More</a>
+                        </div>
+                    </div>
+
+                    <!-- Blog Post 2 -->
+                    <div class="card bg-darker border-0 mb-5 shadow-lg hover-lift transition rounded overflow-hidden on-scroll-fade">
+                        <a href="blog-single.html">
+                            <img src="gym_img/jym05.jpg" class="card-img-top hover-zoom" alt="Blog Image">
+                        </a>
+                        <div class="card-body p-4">
+                            <div class="mb-2 text-muted small text-uppercase font-weight-bold">
+                                <i class="far fa-calendar-alt gradient-text mr-2"></i> Oct 10, 2026 
+                                <span class="mx-2">|</span> 
+                                <i class="far fa-user gradient-text mr-2"></i> Trainer John
+                            </div>
+                            <h3 class="card-title font-weight-bold mb-3"><a href="blog-single.html" class="text-white text-decoration-none hover-gradient">Nutrition Guide: What to Eat Post-Workout</a></h3>
+                            <p class="card-text text-muted mb-4">Your workout doesn't end when you leave the gym. Discover the absolute best foods to consume after a rigorous session to maximize muscle recovery.</p>
+                            <a href="blog-single.html" class="btn btn-outline-gradient text-uppercase font-weight-bold px-4">Read More</a>
+                        </div>
+                    </div>
+
+                    <!-- Pagination -->
+                    <nav aria-label="Page navigation" class="mt-5 on-scroll-fade">
+                        <ul class="pagination justify-content-center bg-darker p-3 rounded shadow">
+                            <li class="page-item disabled">
+                                <a class="page-link bg-dark border-0 text-muted" href="#" tabindex="-1" aria-disabled="true"><i class="fas fa-angle-left"></i> Previous</a>
+                            </li>
+                            <li class="page-item active" style="z-index: 1;"><a class="page-link bg-gradient border-0 text-white" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link bg-dark border-0 text-white hover-gradient" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link bg-dark border-0 text-white hover-gradient" href="#">3</a></li>
+                            <li class="page-item">
+                                <a class="page-link bg-dark border-0 text-white hover-gradient" href="#">Next <i class="fas fa-angle-right"></i></a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-lg-4 mt-5 mt-lg-0">
+                    <div class="sidebar pl-lg-4">
+                        <!-- Search Widget -->
+                        <div class="widget bg-darker p-4 rounded shadow-lg mb-5 on-scroll-fade zoom-in">
+                            <h5 class="text-white font-weight-bold mb-4 border-bottom-gradient pb-2">Search</h5>
+                            <form>
+                                <div class="input-group">
+                                    <input type="text" class="form-control bg-dark border-0 text-white shadow-none" placeholder="Search...">
+                                    <div class="input-group-append">
+                                        <button class="btn btn-gradient" type="button"><i class="fas fa-search"></i></button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                        
+                        <!-- Categories Widget -->
+                        <div class="widget bg-darker p-4 rounded shadow-lg mb-5 on-scroll-fade zoom-in">
+                            <h5 class="text-white font-weight-bold mb-4 border-bottom-gradient pb-2">Categories</h5>
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-3"><a href="#" class="text-muted d-flex justify-content-between hover-gradient transition text-decoration-none"><span>Fitness Tips</span> <span>(12)</span></a></li>
+                                <li class="mb-3 border-top border-dark pt-3"><a href="#" class="text-muted d-flex justify-content-between hover-gradient transition text-decoration-none"><span>Nutrition</span> <span>(8)</span></a></li>
+                                <li class="mb-3 border-top border-dark pt-3"><a href="#" class="text-muted d-flex justify-content-between hover-gradient transition text-decoration-none"><span>Gym Updates</span> <span>(5)</span></a></li>
+                                <li class="pt-3 border-top border-dark"><a href="#" class="text-muted d-flex justify-content-between hover-gradient transition text-decoration-none"><span>Personal Training</span> <span>(3)</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <style>
+                .hover-gradient:hover {
+                    color: var(--primary-color) !important;
+                }
+                .page-link:focus { box-shadow: none; }
+                .pagination .page-item:not(.active) .page-link:hover {
+                    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+                    color: white !important;
+                }
+            </style>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-black pt-5 text-white">
+        <div class="copyright-area bg-darker py-3 border-top" style="border-color: #333 !important;">
+            <div class="container text-center text-muted">
+                &copy; 2026 SpMax Gym. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top transition shadow-lg"><i class="fas fa-chevron-up"></i></a>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
